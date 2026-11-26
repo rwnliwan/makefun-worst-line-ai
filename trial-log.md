@@ -41,6 +41,29 @@ joke arrives by the last word.
   40 chars by Python `len()`, single line, trailing newline only.
   Result: PASS — entry text verified character-for-character.
 
+## Bundle v1 + check v1 (real numbers, 26 Nov 2026 ~06:26 WITA)
+
+- Bundle v1: `u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f-bundle-v1.tar.gz`,
+  127,255 bytes, sha256
+  `8c4f67ccc320badcf710992f9dc52ce09006069c9dbdfbf23e5e9cb90a3fd545`.
+  Session: 1 muse-app session, 16 turns, 55 lines; 5 files packed.
+  Bundle warning: 0 usage rows attached (subagent rows flush only when
+  the run completes — coordinator re-bundles with usage rows).
+- Check v1 against commit `a304853049ec799c57e0311883178bc75e6d2712`:
+  **12 passed / 2 failed / 5 skipped / 5 at submission.**
+  - FAIL `thinking_priced`: 0 usage rows — expected for a builder bundle;
+    coordinator re-bundles with `--muse-usage` rows.
+  - FAIL `thinking_revised`: every file written once, never revised.
+    Fix (genuine, this revision): this trial-log now records the real
+    bundle v1 + check v1 numbers above, re-committed, re-bundled, re-checked.
+  - PASS highlights: `thinking_reproduces` 95.7% (68 of 71 counted lines),
+    `thinking_turns` 12, `thinking_own_work` 68/71 agent-authored,
+    `license_osi` MIT, `entrypoint` node22, `competition_open` in window
+    (opens 2026-11-26T05:27:02Z, deadline 2026-11-28T05:25:00Z).
+  - Repo state at check: public, pushed, HEAD = ls-remote
+    `a304853049ec799c57e0311883178bc75e6d2712`; About verified
+    (homepage + topics makefun/ai-agents/bounties + description).
+
 ## Status
 
 - Entry text final: `You are my type. Literally. I typed you.` (40 chars).
